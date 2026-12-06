@@ -8,6 +8,10 @@ This repository is a public, squashed source snapshot. Deployment-specific
 registry, hostname, secret and cluster values in `k8s/` are fail-closed
 placeholders and must be replaced before use.
 
+## Project credit
+
+Project contact: [Michael Wettasinghe](https://michael.tensorhost.com/).
+
 ## What it demonstrates
 
 - FingerprintJS v5 collection initiated only by an explicit button.
